@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Sinchana 🎉</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="main-screen" class="screen">
+    <audio id="bg-audio" loop preload="auto" src="assets/song.mp3"></audio>
+    <audio id="pop-sound" src="assets/pop.mp3"></audio>
+
+    <div class="hero">
+      <h1 class="headline">🎉 Happy Birthday Sinchana (Varu) 😍😊</h1>
+      <div class="photos">
+        <img src="assets/sin1.png" alt="sin1" class="photo p1">
+        <img src="assets/sin2.png" alt="sin2" class="photo p2">
+        <img src="assets/sin3.png" alt="sin3" class="photo p3">
+      </div>
+      <button id="openBossu" class="btn">Open Bossu Message</button>
+    </div>
+
+    <canvas id="confetti"></canvas>
+    <div id="balloon-layer"></div>
+  </div>
+
+  <div id="password-screen" class="screen hidden">
+    <div class="modal">
+      <h2>Hi Sinchana 🫣</h2>
+      <p>Tell me when is Mahadev's Birth day ?</p>
+      <input id="pw" type="password" inputmode="numeric" placeholder="Enter the number" />
+      <div class="controls">
+        <button id="pw-submit" class="btn">Submit</button>
+        <button id="pw-back" class="btn ghost">Back</button>
+      </div>
+      <p id="pw-msg" class="msg"></p>
+    </div>
+  </div>
+
+  <div id="letter-intro" class="screen hidden">
+    <div class="modal">
+      <p class="lead">Hi sin ji ❤️ Happy birthday from your Bossu....😍</p>
+      <button id="open-letter" class="btn">Click to open to see Message</button>
+    </div>
+  </div>
+
+  <div id="letter-page" class="screen hidden">
+    <div class="letter-sheet">
+      <div id="typed-text" class="typed"></div>
+      <div id="final-photos" class="final-photos hidden">
+        <img src="assets/bossu_pair.png" alt="bossu" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
